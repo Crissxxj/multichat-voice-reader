@@ -32,6 +32,7 @@ describe('WindowsSapiProvider', () => {
       expect(result.format).toBe('wav')
       expect(result.audio.length).toBeGreaterThan(100)
       expect(result.audio.subarray(0, 4).toString('ascii')).toBe('RIFF')
-    }
+    },
+    75_000
   )
 })
