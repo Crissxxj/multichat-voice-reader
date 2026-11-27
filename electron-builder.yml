@@ -1,0 +1,26 @@
+appId: com.multichat.voicereader
+productName: MultiChat Voice Reader
+directories:
+  buildResources: resources
+  output: release
+files:
+  - out/**/*
+  - package.json
+extraResources:
+  - from: LICENSE
+    to: LICENSE.txt
+  - from: THIRD_PARTY_NOTICES.txt
+    to: THIRD_PARTY_NOTICES.txt
+asar: true
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  artifactName: MultiChat-Voice-Reader-${version}-Setup.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: MultiChat Voice Reader
